@@ -1,0 +1,6 @@
+{
+  "name": "Brock AI",
+  "description": "Brock AI is a premium multi-functional AI assistant by CEO Gaurav, with high-fidelity animations for code writing, image generation, analysis, and a witty personality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
